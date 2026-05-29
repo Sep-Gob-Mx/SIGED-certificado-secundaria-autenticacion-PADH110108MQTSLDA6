@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-PADH110108MQTSLDA6
+PADH110108MQTSLDA6
